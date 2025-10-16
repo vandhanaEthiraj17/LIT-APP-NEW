@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">lit</string>
+    <!-- TODO: Replace with your Facebook App ID. Both values must use the 'fb' scheme prefix. -->
+    <!-- Example: if your numeric app id is 123456789012345 then set facebook_app_id to "fb123456789012345" -->
+    <string name="facebook_app_id">fb123456789012345</string>
+    <!-- fb login protocol scheme has the format: "fb{FACEBOOK_APP_ID}" -->
+    <string name="fb_login_protocol_scheme">fb123456789012345</string>
+</resources>

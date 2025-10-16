@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Minimal placeholder Firebase config to satisfy native plugin during startup.
+         These are placeholders so the app doesn't crash; replace with real
+         values from google-services.json or FlutterFire CLI later. -->
+
+    <string name="google_app_id">1:000000000000:android:0000000000000000</string>
+    <string name="google_api_key">AIzaSyD-PLACEHOLDER-REPLACE_ME</string>
+    <string name="firebase_database_url">https://your-project-id.firebaseio.com</string>
+    <string name="gcm_defaultSenderId">000000000000</string>
+    <string name="project_id">your-project-id</string>
+    <string name="google_storage_bucket">your-project-id.appspot.com</string>
+    <string name="default_web_client_id">000000000000-xxxxxxxxxxxxxxxxxxxxxxxx.apps.googleusercontent.com</string>
+    <string name="mobilesdk_app_id">1:000000000000:android:0000000000000000</string>
+</resources>
