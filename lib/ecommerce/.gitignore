@@ -1,0 +1,10 @@
+# Flutter / Dart
+build/
+.android/
+.ios/
+.dart_tool/
+.idea/
+.packages
+.pub-cache/
+.pub/
+*.log
