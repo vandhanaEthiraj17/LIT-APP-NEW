@@ -8,6 +8,7 @@ import 'package:lit/ecommerce/wishlist_service.dart';
 import 'package:lit/ecommerce/cart_service.dart'; // ✅ ADD THIS LINE
 
 // ✅ Screens & Pages
+import 'package:lit/pages/help_and_support_page.dart';
 import 'screens/main_layout.dart';
 import 'pages/ir_icon_page.dart';
 import 'pages/profile_page.dart';
@@ -86,6 +87,7 @@ class MyApp extends StatelessWidget {
       ),
       home: firebaseOk ? const MainLayout() : const _DebugFallbackHome(),
       routes: {
+        '/help-and-support': (context) => const HelpAndSupportPage(),
         '/home': (context) => const MainLayout(),
         '/login': (context) => const SignInPage(),
         '/signin': (context) => const SignInPage(),
